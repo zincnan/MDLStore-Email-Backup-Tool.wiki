@@ -3,9 +3,8 @@
 2. 检索邮件数据：支持根据主题、联系人、正文关键字等条件检索，以及基于附件内容全文检索，快速匹配并高亮关键信息。
 3. 浏览邮件内容：直接查看邮件内容，浏览附件内容；附件内部支持关键信息查找。
 
-### 源代码、压缩包及安装包：
-GitHub地址：[https://github.com/zincnan/MDLStore-Email-Backup-Tool](http://jump2.bdimg.com/safecheck/index?url=rN3wPs8te/r8jfr8YhogjfUWFoMgIRa84vtnsNuRobqzCJ+pRpo9fqNBb1477i1ZTKGH26QmpTsDRYDKpp8AISDNjVb3mGHWi5oRQeng4GgqiyvnVzuOc8ox5tMrfpdBDmyG7W8vn40NqcgCqjj6xJ4uhyI80KIgePg4ZH+ajYUwR+p7MgSD8nY9qHh6BM0y)
-压缩包和安装包（压缩包解压即用，安装包安装到指定位置，二选一即可）：链接: https://pan.baidu.com/s/1EFGy5uvuhv3TRWCOkOKEog?pwd=mh9a 提取码: mh9a
+### 压缩包及安装包：
+（压缩包解压即用，安装包安装到指定位置，二选一即可）：链接: https://pan.baidu.com/s/1EFGy5uvuhv3TRWCOkOKEog?pwd=mh9a 提取码: mh9a
 
 ### 用户操作指南:
 ​Step1:添加邮箱账户（注意：密码大多是邮箱账户的授权码，需要在对应邮箱服务中开启IMAP协议，并生成对应的授权码。）
